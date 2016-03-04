@@ -1,4 +1,4 @@
-![UML DIAGRAM](http://i.imgur.com/SWe8MTt.png)
+[[https://github.com/cs361-W16/Blackjack-2/blob/master/UML_diagram.png]]
 
 Looks like you can't upload images directly, so there's an image hosted on Imgur.
 
