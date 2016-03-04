@@ -2,15 +2,15 @@
 
 **Conversation:** Two cards with images will be dealt to the player, along with one card that only displays the card back and one card face-up will be displayed to the dealer. 
 
-**Confirmation:** You should be able to see the cards when the game starts and we will make a test to make sure the users hand and dealers hand has two cards.
+**Confirmation:** You should be able to visually confirm two cards for each player, two face up for the player and one face down, one face up for the dealer.
 
 ***
 
 **Card:** As a player I want to be able to hit so that I can get another card to get closer to 21 so that I can win.
 
-**Conversation:** Visually another card will be displayed on the board for the player and internally the players hand will have another card added to it.
+**Conversation:** Visually another card will be displayed on the board for the player and internally the player's count increases based on the value of the card drawn.
 
-**Confirmation:** You should see another card added to the board and internally the players hand should have another card.
+**Confirmation:** You should be able to visually confirm a new card added to the previous cards. Internally, the player's card count should have increased appropriately.
 
 ***
 
@@ -22,15 +22,15 @@
 
 ***
 
-**Card:** As a player when I am dealt two cards with the same value I want to split them so that i can get two chances to get 21. 
+**Card:** As a player when I am dealt two cards with the same value I want to be able to split them so that I can potentially gain more money.
 
-**Conversation:** When split is hit at a valid time the cards will split and create two columns.
+**Conversation:** When split is selected at a valid time the cards will split and create two new "hands". The game will continue for each hand separately.
 
 **Confirmation:** Visually the cards will move apart and internally the player will then have two hands.
 
 ***
 
-**Card:** as a player when I am happy with my current hand I want to hit stay so that dont go over 21.
+**Card:** As a player when I am happy with my current hand I want to hit stay so that don't go over 21.
 
 **Conversation:** When stay is hit the dealers remaining cards will be revealed and then the game will determine who wins
 
@@ -38,28 +38,19 @@
 
 ***
 
-**Card:** As a player I want to fold when dealt a bad hand so that I dont lose too much money.
+**Card:** As a gambling addict I want to double down my bet when I think I have a good hand so that i can get more money.
 
-**Conversation:** when fold is hit a new hand will be dealt to the user and the dealer.
+**Conversation:** The current bet of the hand will be doubled. This will take the bet from the $2 anti to $4 only, since we are not implementing hand-by-hand betting.
 
-**Confirmation:** The cards will display the card back.
-
-***
-
-**Card:** As a player I want to double down my bet when I think i have a winning hand so that i can get more money.
-
-**Conversation:** The current bet will be doubled.
-
-**Confirmation:** The money decreases by the current bet. 
+**Confirmation:** The player's money decreases by $2, and the pot increases by $2.
 
 ***
 
 **Card:** As a user I want to know what move is not not allowed so that I dont keep doing that and waste time.
 
-**Conversation:** A pop up will display saying error and what you did wrong.
+**Conversation:** A pop up will display the error and what you did wrong.
 
-**Confirmation:** The game will pause and display a pop up.
+**Confirmation:** The game will pause and display a pop up on attempting to split cards that cannot be split.
 
 ***
 
-card: CREATE PLAYER, CREATE DEALER, CREATE HANDS, 
