@@ -8,21 +8,21 @@
 
 **Card:** As a player I want to be able to hit so that I can get another card to get closer to 21 so that I can win.
 
-**Conversation:** Visually another card will be displayed on the board for the player and internally the player's count increases based on the value of the card drawn.
+**Conversation:** Visually another card will be displayed on the board for the player and internally the player's hand receives the new card.
 
-**Confirmation:** You should be able to visually confirm a new card added to the previous cards. Internally, the player's card count should have increased appropriately.
+**Confirmation:** You should be able to visually confirm a new card added to the previous cards, and the player's displayed total should increase correctly.
 
 ***
 
 **Card:** As a player, I want cards and a deck to be able to play the game.
 
-**Conversation:** There are four suits with 13 possible face values, making 52 (unique) cards minus jokers. Suits are: hearts, spades, clubs, diamonds. Face values go from Ace (one) to 10, along with jack (11), queen (12), king (13).
+**Conversation:** There are four suits with 13 possible face values, making 52 (unique) cards minus jokers. Suits are: hearts, spades, clubs, diamonds. Face values go from Ace (one) to 10, along with jack (11), queen (12), king (13). These are not the actual values as they are played, but these ones are how we tell the cards apart.
 
-**Confirmation:** Cards should have a suit and value. Each deck should have 52 cards
+**Confirmation:** Cards should have a suit and value. Each deck should have 52 cards at the start.
 
 ***
 
-**Card:** As a player when I am dealt two cards with the same value I want to be able to split them so that I can potentially gain more money.
+**Card:** As a gambler when I am dealt two cards with the same value I want to be able to split them so that I can potentially gain more money.
 
 **Conversation:** When split is selected at a valid time the cards will split and create two new "hands". The game will continue for each hand separately.
 
@@ -46,11 +46,10 @@
 
 ***
 
-**Card:** As a user I want to know what move is not not allowed so that I dont keep doing that and waste time.
+**Card:** As a user I want to know what move is not not allowed so that I don't keep doing that and waste time.
 
 **Conversation:** A pop up will display the error and what you did wrong.
 
 **Confirmation:** The game will pause and display a pop up on attempting to split cards that cannot be split.
 
 ***
-
