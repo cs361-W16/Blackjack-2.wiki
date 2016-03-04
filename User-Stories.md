@@ -1,6 +1,6 @@
-**Card:** As a user I want there to be two cards initially dealt to me and two hidden cards dealt to the dealer so that I can begin to play blackjack.
+**Card:** As a user I want there to be two cards initially dealt to me and one hidden card and one visible card dealt to the dealer so that I can begin to play blackjack.
 
-**Conversation:** Two cards with images will be dealt to the player and two cards that only display the card back will be displayed to the dealer. 
+**Conversation:** Two cards with images will be dealt to the player, along with one card that only displays the card back and one card face-up will be displayed to the dealer. 
 
 **Confirmation:** You should be able to see the cards when the game starts and we will make a test to make sure the users hand and dealers hand has two cards.
 
