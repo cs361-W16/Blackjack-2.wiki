@@ -4,6 +4,7 @@
 
 **Confirmation:** You should be able to visually confirm two cards for each player, two face up for the player and one face down, one face up for the dealer.
 
+cam (remove this later)
 ***
 
 **Card:** As a player I want to be able to hit so that I can get another card to get closer to 21 so that I can win.
@@ -12,6 +13,7 @@
 
 **Confirmation:** You should be able to visually confirm a new card added to the previous cards, and the player's displayed total should increase correctly.
 
+brandon (remove this later)
 ***
 
 **Card:** As a player, I want cards and a deck to be able to play the game.
@@ -20,6 +22,7 @@
 
 **Confirmation:** Cards should have a suit and value. Each deck should have 52 cards at the start.
 
+jonathan (remove this later)
 ***
 
 **Card:** As a gambler when I am dealt two cards with the same value I want to be able to split them so that I can potentially gain more money.
