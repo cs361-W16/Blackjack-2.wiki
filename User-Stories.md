@@ -53,3 +53,9 @@
 **Confirmation:** The game will pause and display a pop up on attempting to split cards that cannot be split.
 
 ***
+
+**Card:** As a non-blind person, I want to be able to view all of this on the page so I can interact with the game correctly.
+
+**Conversation:** Essentially, the front end. Also including the routes and the design.
+
+**Confirmation:** The game should have a nice looking appearance that is similar to the paper prototypes that also allows one to interact with the backend correctly.
